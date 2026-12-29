@@ -23,7 +23,7 @@ This application provides:
 """)
 
 # Load dataset
-df = pd.read_csv("data/raw/titanic.csv")
+df = pd.read_csv("titanic.csv")
 
 # Sidebar navigation
 st.sidebar.title("Navigation")
