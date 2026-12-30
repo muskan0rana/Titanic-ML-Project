@@ -134,7 +134,7 @@ elif page == "Prediction":
 
         import joblib
 
-        model = joblib.load("models/best_classification_model.pkl")
+        model = joblib.load("best_classification_model.pkl")
 
         prediction = model.predict(passenger)[0]
 
@@ -149,7 +149,7 @@ elif page == "Prediction":
 
         import joblib
 
-        model = joblib.load("models/best_regression_model.pkl")
+        model = joblib.load("best_regression_model.pkl")
 
         fare_prediction = model.predict(
             passenger.drop(columns=['fare'])
